@@ -32,3 +32,9 @@
 // - Deleted directory "HallIanaM11 - Greenfoot Project" to make room for a Module-neutral "HallIanaCSC170 - Greenfoot Project"; nothing but the name has been changed for the purposes of this project 
 // - Documents folder updated, forgot to update the Instructions and Concept docs.
 // End 11/20/26
+//12/6/26 - 12/7/26
+// - Implemented levels one, two, and three, with progression through each to the demo ending screen confirmed.
+// - Implemented all enemies fully, with each level featuring at least one new variety.
+// - Improved enemy pathfinding to navigate the tunnels without getting stuck, with the "do nothing" method becoming a wander method for non-hunters.
+// - Most enemies now restore your gold, if you previously lost a battle, effectively granting you an extra life and chance at the good and best endings.
+// End 12/7/26
