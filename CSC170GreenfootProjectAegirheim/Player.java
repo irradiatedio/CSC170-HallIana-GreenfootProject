@@ -3,11 +3,12 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
 /**
  * Write a description of class player here.
  * 
- * @author (your name) 
+ * @author Iana Hall 
  * @version (a version number or a date)
  */
 public class Player extends Actor
 {
+    private GreenfootSound encounterSound = new GreenfootSound("sound1.wav");
     private Score score;
     
     private int speed = 3;
@@ -36,7 +37,9 @@ public class Player extends Actor
         isMoving = false;
         movePlayer();
         checkAccessSwitch();
-        checkEscapeDEMO();
+        if (checkEscape()){
+            return;
+        }
         touchEnemy();
     }
     
@@ -96,15 +99,14 @@ public class Player extends Actor
         }
     }
     
-    private void checkEscapeDEMO(){
-        /*this Escape method will stop the prototype when you pass over it. 
-        *end of experience, congradulations, please hit reset. In the full project the Escape
-        *method proper will progress the map when you pass over it, and if it is
-        *level 3, process the ending.
+    private boolean checkEscape(){
+        /*Loads next level when touched. If variable currentLevel > 3, it instead triggers the ending.
         */
        if (isTouching(Escape.class)){
-           Greenfoot.setWorld(new EndingDEMO());
+           ((SeaBed) getWorld()).loadNextLevel();
+           return true;
        }
+       return false;
     }
     
     private void touchEnemy(){
@@ -115,6 +117,7 @@ public class Player extends Actor
                 SeaBed currentWorld = (SeaBed) getWorld();
                 
                 currentWorld.removeObject(touchedEnemy);
+                encounterSound.play();
                 Greenfoot.setWorld(new FieldOfBattle(this, touchedEnemy));
             }   
         }
@@ -149,6 +152,10 @@ public class Player extends Actor
         return currentHP;
     }
     
+    public void setCurrentHP(int setHP){
+        this.currentHP = setHP;
+    }
+    
     public int getAttack (){
         return attack;
     }
@@ -156,7 +163,7 @@ public class Player extends Actor
     public int getDefense() {
         return defense;
     }
-    
+
     public boolean getGold() {
         return hasGold;
     }

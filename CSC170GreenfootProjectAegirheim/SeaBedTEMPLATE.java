@@ -3,7 +3,7 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
 /**
  * Write a description of class SeaBedTEMPLATE here.
  * 
- * @author (your name) 
+ * @author Iana Hall
  * @version (a version number or a date)
  */
 public class SeaBedTEMPLATE extends World
@@ -22,7 +22,6 @@ public class SeaBedTEMPLATE extends World
         /*
         private char[][] seaBedEmptyRoom = {
         {'w','w','w','w','w','w','w','w','w','w','w','w','w','w'},
-        {'w','.','.','.','.','.','.','.','.','.','.','.','.','w'},
         {'w','.','.','.','.','.','.','.','.','.','.','.','.','w'},
         {'w','.','.','.','.','.','.','.','.','.','.','.','.','w'},
         {'w','.','.','.','.','.','.','.','.','.','.','.','.','w'},

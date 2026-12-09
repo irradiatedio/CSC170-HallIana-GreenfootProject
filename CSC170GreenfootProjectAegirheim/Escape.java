@@ -3,7 +3,7 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
 /**
  * Write a description of class Escape here.
  * 
- * @author (your name) 
+ * @author Iana Hall
  * @version (a version number or a date)
  */
 public class Escape extends Actor

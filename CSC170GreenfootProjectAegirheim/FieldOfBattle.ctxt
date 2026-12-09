@@ -1,6 +1,6 @@
 #BlueJ class context
 comment0.target=FieldOfBattle
-comment0.text=\r\n\ Write\ a\ description\ of\ class\ FieldOfBattle\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ FieldOfBattle\ here.\r\n\ \r\n\ @author\ Iana\ Hall\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
 comment1.params=player\ enemy
 comment1.target=FieldOfBattle(Player,\ Enemy)
 comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ FieldOfBattle.\r\n\ \r\n
