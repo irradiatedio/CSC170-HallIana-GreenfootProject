@@ -38,3 +38,9 @@
 // - Improved enemy pathfinding to navigate the tunnels without getting stuck, with the "do nothing" method becoming a wander method for non-hunters.
 // - Most enemies now restore your gold, if you previously lost a battle, effectively granting you an extra life and chance at the good and best endings.
 // End 12/7/26
+//12/8/26
+// - Implemented sound effects, using sound1.wav and sound2.wav from Module 14 Assignment3. A battle start jingle and an alert sound for low HP has been added, as well as a sound that plays when a map loads.
+// - Good, Best, Bad, and Loss Condition endings implemented, with the endings looping back to level 1
+// - Project is now ready for presentation, updating documents and repository.
+// End 12/8/26
+
